@@ -1,0 +1,22 @@
+[
+  {
+    "question_id": 1,
+    "label": "A",
+    "system": "team"
+  },
+  {
+    "question_id": 1,
+    "label": "B",
+    "system": "single"
+  },
+  {
+    "question_id": 2,
+    "label": "A",
+    "system": "single"
+  },
+  {
+    "question_id": 2,
+    "label": "B",
+    "system": "team"
+  }
+]

@@ -1,0 +1,5 @@
+question_id,system,model,calls,tokens,seconds,status
+1,team,gemini-3.5-flash-lite,,,,"503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+1,single,gemini-3.5-flash-lite,1,585,2.32,ok
+2,single,gemini-3.5-flash-lite,1,551,2.25,ok
+2,team,gemini-3.5-flash-lite,,,,"503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"

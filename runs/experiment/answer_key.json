@@ -1,0 +1,52 @@
+[
+  {
+    "question_id": 1,
+    "label": "A",
+    "system": "team"
+  },
+  {
+    "question_id": 1,
+    "label": "B",
+    "system": "single"
+  },
+  {
+    "question_id": 2,
+    "label": "A",
+    "system": "single"
+  },
+  {
+    "question_id": 2,
+    "label": "B",
+    "system": "team"
+  },
+  {
+    "question_id": 3,
+    "label": "A",
+    "system": "single"
+  },
+  {
+    "question_id": 3,
+    "label": "B",
+    "system": "team"
+  },
+  {
+    "question_id": 4,
+    "label": "A",
+    "system": "single"
+  },
+  {
+    "question_id": 4,
+    "label": "B",
+    "system": "team"
+  },
+  {
+    "question_id": 5,
+    "label": "A",
+    "system": "team"
+  },
+  {
+    "question_id": 5,
+    "label": "B",
+    "system": "single"
+  }
+]
